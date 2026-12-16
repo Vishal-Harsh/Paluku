@@ -1,0 +1,7 @@
+dist/
+.vercel/
+node_modules/
+.env*
+*.png
+.audio-tools/
+Paluku.html
